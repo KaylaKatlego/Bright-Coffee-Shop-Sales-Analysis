@@ -2,7 +2,7 @@
 
 # Bright Coffee Shop | Sales Analysis
 
-**January–June 2023 · Three New York stores · BrightLearn case study**
+**January-June 2023 · Three New York stores · BrightLearn case study**
 
 ## About the project
 
@@ -14,7 +14,7 @@ I used Databricks SQL to prepare the data and built four dashboards, each with a
 
 | Total revenue | Transaction records | Units sold | Products |
 | :---: | :---: | :---: | :---: |
-| **698,812.33** | **149,116** | **214,470** | **80** |
+| **698 812.33** | **149 116** | **214 470** | **80** |
 
 Revenue figures are expressed in the dataset's monetary units; the source does not explicitly establish a currency.
 
@@ -67,10 +67,10 @@ Late morning was the strongest trading period, accounting for 31.5% of revenue. 
 
 | Measure | Result |
 | --- | --- |
-| Highest-revenue product | Sustainably Grown Organic Lg — 21,151.75 |
-| Highest-volume product | Earl Grey Rg — approximately 4,710 units |
+| Highest-revenue product | Sustainably Grown Organic Lg — 21 151.75 |
+| Highest-volume product | Earl Grey Rg — approximately 4 710 units |
 | Leading category | Coffee — approximately 269,952 revenue |
-| Leading product type by revenue | Barista Espresso — 91,406.20 |
+| Leading product type by revenue | Barista Espresso - 91 406.20 |
 
 The highest-volume product was not the highest-revenue product. I therefore compared quantities and revenue together, using a scatter plot and a product performance table rather than relying on revenue rankings alone.
 
@@ -82,9 +82,9 @@ The highest-volume product was not the highest-revenue product. I therefore comp
 
 | Store | Revenue |
 | --- | ---: |
-| Hell's Kitchen | 236,511.17 |
-| Astoria | 232,243.91 |
-| Lower Manhattan | 230,057.25 |
+| Hell's Kitchen | 236 511.17 |
+| Astoria | 232 243.91 |
+| Lower Manhattan | 230 057.25 |
 
 Hell's Kitchen led the three stores, but the gap between the highest- and lowest-revenue locations was only about 2.8% of the lowest store's revenue. Coffee was the leading category at the top store. The category matrix and scatter chart provide a more detailed comparison of the product mix across locations.
 
@@ -97,12 +97,6 @@ Hell's Kitchen led the three stores, but the gap between the highest- and lowest
 | Coffee is the leading category | Prioritise availability of popular coffee products. |
 | Product rankings differ by revenue and quantity | Review low-volume products and test bundles or promotions before reducing stock. |
 | Store revenue is relatively balanced | Compare category demand before making location-specific inventory changes. |
-
-## Limitations and next steps
-
-The analysis covers six months only. The dataset does not include product costs, customer identifiers, stock levels or staffing costs, so profitability, repeat purchasing and the causes of sales differences cannot be established. A transaction ID is treated as a transaction record, not necessarily a unique customer visit.
-
-Further work could include automated monthly reporting, demand forecasting and evaluating promotions against actual sales and margins.
 
 ## Project tools
 
@@ -117,4 +111,4 @@ Further work could include automated monthly reporting, demand forecasting and e
 ## Author
 
 **Katlego Leroala**  
-BrightLearn — Data Analytics
+BrightLearn - Data Analytics
