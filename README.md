@@ -1,4 +1,4 @@
-![Bright Coffee Shop — Sales Analysis](assets/coffee-banner.png)
+![Bright Coffee Shop — Sales Analysis](coffee-banner.png)
 
 # Bright Coffee Shop | Sales Analysis
 
@@ -55,7 +55,7 @@ The executive dashboard provides a consolidated view of revenue, transaction vol
 
 **Looker Studio**
 
-![Sales timing dashboard](assets/looker-studio.png)
+![Sales timing dashboard](looker-studio.png)
 
 Late morning was the strongest trading period, accounting for 31.5% of revenue. The 09:00–11:59 interval generated 220,162.06, with the busiest revenue hour between 10:00 and 11:00. Monday led sales by day of the week, although the difference between Monday and Friday was small.
 
@@ -63,7 +63,7 @@ Late morning was the strongest trading period, accounting for 31.5% of revenue. 
 
 **Databricks**
 
-![Product performance dashboard](assets/databricks.png)
+![Product performance dashboard](databricks.png)
 
 | Measure | Result |
 | --- | --- |
@@ -78,7 +78,7 @@ The highest-volume product was not the highest-revenue product. I therefore comp
 
 **Power BI**
 
-![Store performance dashboard](assets/power-bi.png)
+![Store performance dashboard](power-bi.png)
 
 | Store | Revenue |
 | --- | ---: |
